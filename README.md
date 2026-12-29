@@ -125,4 +125,4 @@ serving the prerendered HTML/CSS/JS. To add server logic:
 
 ## License
 
-MIT — do what you like with it.
+The code is MIT licensed, see [LICENSE](LICENSE). The blog posts in `src/content/blog/` are [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
